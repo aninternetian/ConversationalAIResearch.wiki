@@ -1,16 +1,6 @@
-# Conversational AI Research
-My notes, references, research and trends of chatbot development
-\
-&nbsp;
+# Overview
 
-## Contents
-- Market Study/research
-- Best practices
-- Conversation design
-- User experience
-- Persona
-- Future chatbot
-- IVA
+My notes, references, research and trends of chatbot development
 \
 &nbsp;
 

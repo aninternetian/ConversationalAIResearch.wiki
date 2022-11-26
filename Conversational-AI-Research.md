@@ -24,7 +24,7 @@ My notes, references, research and trends of chatbot development
 - Gather feedback for service improvements
 - 45% of end users prefer chatbots as the primary mode of communication  
 
-![Global chatbot market](https://imgur.com/KOKJFmu.jpg)
+![Global chatbot market](https://imgur.com/y36nInL.jpg)
 \
 &nbsp;
 
@@ -76,7 +76,7 @@ Asynchronous Channels - Typically resumed by a customer
 *How does it work?*  
 Uses various technologies such as Automatic Speech Recognition (ASR), Natural Language Processing (NLP), Dialog management, and Machine Learning to communicate with humans at a human level.
 
-![ML flow for NLP](https://imgur.com/avCMR25.jpg)
+![What makes conversational AI work](https://imgur.com/jXXk2sx.jpg)
 \
 &nbsp;
 
@@ -99,7 +99,6 @@ Dialog management orchestrates responses, and converts them into human understan
 *Machine Learning* - Learning  
 Uses reinforced learning by accepting corrections and learning from the experience to deliver a better response in future interactions
 
-![ML's NLP reinforcement learning](https://imgur.com/AFydsLO.jpg)
 \
 &nbsp;
 
@@ -122,7 +121,7 @@ Uses reinforced learning by accepting corrections and learning from the experien
 - Scale across channels and easily grow with your business to meet new and changing business goals
 - Designed to be a company’s best agent
 
-![From IVR to IVA](https://imgur.com/hSqvRYi.jpg)
+![From IVR to IVA](https://imgur.com/dkF0lOr.jpg)
 \
 &nbsp;
 
@@ -131,7 +130,7 @@ Uses reinforced learning by accepting corrections and learning from the experien
 - Identify customers pain
 - Use the customer journey mapping.
 
-![Omni-platform for Conversational AI](https://imgur.com/btK8qvl.jpg)
+![Omni-platform for Conversational AI](https://imgur.com/3USCPXQ.jpg)
 \
 &nbsp;
 
@@ -164,7 +163,7 @@ Solutions connect to backend systems and workflows to complete transactions. Ope
 ## Best practices
 Also includes responsible AI  
 
-![Best practices](https://imgur.com/9P08YLx.jpg)
+![Best practices](https://imgur.com/8hyms3k.jpg)
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=OMurp_9B1Z4
 " target="_blank"><img src="http://img.youtube.com/vi/OMurp_9B1Z4/0.jpg" 
@@ -244,8 +243,6 @@ Voice chatbot, next stage
 - Move from text to voice/speech for a hands-free approach
 - Reduce frustrations from waiting on the phone while hearing “your call is important to us”
 - Transcript to chatbot
-
-![Voice conversational AI](https://imgur.com/h5Kj5SK.jpg)
 \
 &nbsp;
 
